@@ -11,4 +11,7 @@ while an agent is on the move on an edge he has an destination node but when he 
 ## choosing the next node
 when we need to choose the next node first we need an update on our list of pokemons 
 after that we need to find the closest pokemon to the src node of our agent that is note signed to anther agent if he is we need to check if the other agent is closer to this then we are if so we need dont go to him and we find anther close pokemon thats how we make sure that we dont send two agents to the same pokemon
-since we cant with our algorithm force the closest route to be through a specific node then we cant just do the shourtesPath between the dest of the edge on which the Pokémon is sitting and the src of the agent becouse maby there is a closere rout that doesn't go on this edge thats why we need to send the agent to the src of the edge of the Pokémon and our agent src and after he gets there we send him to the distention of the edge.    
+since we cant with our algorithm force the closest route to be through a specific node then we cant just do the shourtesPath between the dest of the edge on which the Pokémon is sitting and the src of the agent becouse maby there is a closere rout that doesn't go on this edge thats why we need to send the agent to the src of the edge of the Pokémon and our agent src and after he gets there we send him to the distention of the edge. 
+
+# our levels scours
+   ![](https://github.com/AmitKarach/Ex2/raw/master/picture/scoreTabale.png)
