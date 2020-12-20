@@ -1,3 +1,4 @@
+# Pokémon game
 # ![](https://github.com/AmitKarach/Ex2/blob/master/picture/%D7%A4%D7%95%D7%A7%D7%99%D7%9E%D7%95%D7%9F.png?raw=true)
 
 welcome to our Pokémon game! 
